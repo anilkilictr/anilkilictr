@@ -1,139 +1,39 @@
-<div align="center">
+# Anıl Kılıç
 
-# Hi, I'm Anıl Kılıç 👋
+**Solo builder & creator · Software products · Infrastructure · Automation**
 
-### System & Network Engineer | Network Security | Self-Hosted Infrastructure | IT Automation
+I build and run software across the full lifecycle: shaping the product, developing the application, setting up its infrastructure, and keeping it working in production. My background in systems and network engineering informs how I approach security, reliability, and day-to-day operations.
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1200&color=00B4D8&center=true&vCenter=true&width=700&lines=Enterprise+Networking+%26+Security;Cisco+%7C+Fortinet+%7C+Windows+Server;Docker+%7C+Self-Hosted+Infrastructure+%7C+Homelab;n8n+%7C+PowerShell+%7C+Python+%7C+AI+Workflows)](https://git.io/typing-svg)
+Much of my product work lives in private repositories. The public links below show what those projects do and the technical work I can share.
 
-[![Website](https://img.shields.io/badge/Website-anilkilictr.com-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.anilkilictr.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anıl%20Kılıç-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/anilkilictr)
-[![Medium](https://img.shields.io/badge/Medium-Technical%20Blog-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@anilkilictr)
-[![Profile Views](https://komarev.com/ghpvc/?username=anilkilictr&style=for-the-badge&color=00B4D8)](https://github.com/anilkilictr)
+## Selected work
 
-</div>
+### DSP — QR menus and guest services
 
----
+A hospitality platform for hotels and venues. Guests use QR codes to reach digital menus and services, while operators manage their properties through an admin interface. I work across product decisions, application development, infrastructure, deployment, and operations.
 
-## 👨‍💻 About Me
+- **Product:** [dsp.tr](https://dsp.tr/)
+- **Technology:** TypeScript, Next.js, React, Drizzle ORM, PostgreSQL, Redis, Docker, Turborepo / pnpm
 
-I am a **System & Network Engineer** focused on enterprise networking, infrastructure operations, network security and IT automation.
+### Apartera — residential community management
 
-My GitHub profile is designed as a technical portfolio where I document practical labs, configurations, troubleshooting notes and automation projects around real-world infrastructure scenarios.
+A product for apartment buildings and residential sites, bringing shared decisions, house rules, and resident voting into a mobile-friendly experience. I work on the product, code, infrastructure, and operations from end to end. The product is in active development.
 
-My current technical focus includes:
+- **Site:** [apartera.com.tr](https://apartera.com.tr/)
+- **Technology:** TypeScript, Next.js, React, Tailwind CSS, Drizzle ORM, PostgreSQL, Docker, Turborepo / pnpm
 
-- Enterprise network design, routing and switching
-- FortiGate firewall, VPN and secure network architecture
-- Windows Server, Active Directory, DNS, DHCP and GPO
-- Docker-based self-hosted infrastructure
-- Monitoring with Zabbix and Grafana
-- PowerShell, Bash, Python and n8n-based IT automation
-- AI-assisted IT operations and local LLM workflows
+### Enterprise network and security lab
 
----
+A public multi-site infrastructure lab covering Cisco switching and routing, FortiGate, Active Directory, and DHCP relay. It reflects the systems and network engineering work I bring to product development.
 
-## 🧭 Current Focus
+- **Repository:** [enterprise-network-fortigate-lab](https://github.com/anilkilictr/enterprise-network-fortigate-lab)
 
-| Area | Focus |
-|---|---|
-| Role | System & Network Engineer |
-| Location | Türkiye |
-| Core Infrastructure | Enterprise Network Infrastructure |
-| Security | Network Security & Firewall Operations |
-| Systems | Windows Server & Active Directory |
-| Automation | PowerShell, Bash, Python, n8n |
-| Learning Path | Advanced Cisco Networking, Fortinet Security, Linux and Containerized Services |
+## How I work
 
----
+I take a hands-on role from idea to deployment, combining product thinking with engineering and operations. I use AI tools to support design, implementation, troubleshooting, and iteration, with human review of the final decisions and releases.
 
-## 🛠️ Tech Stack
+## Links
 
-### 🌐 Networking & Security
-
-![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Fortinet](https://img.shields.io/badge/Fortinet-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![OpenVAS](https://img.shields.io/badge/OpenVAS-2E8B57?style=for-the-badge&logoColor=white)
-![VPN](https://img.shields.io/badge/VPN-SSL%20%7C%20IPsec-0052CC?style=for-the-badge)
-![RADIUS](https://img.shields.io/badge/RADIUS-802.1X-0052CC?style=for-the-badge)
-
-### 🖥️ Systems & Infrastructure
-
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
-![Hyper-V](https://img.shields.io/badge/Hyper--V-0078D6?style=for-the-badge&logo=microsoft&logoColor=white)
-![IIS](https://img.shields.io/badge/IIS-0078D6?style=for-the-badge&logo=microsoft&logoColor=white)
-
-### ⚙️ Automation & DevOps
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### 📊 Monitoring, Backup & Operations
-
-![Zabbix](https://img.shields.io/badge/Zabbix-CC0000?style=for-the-badge&logo=zabbix&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Veeam](https://img.shields.io/badge/Veeam-00B336?style=for-the-badge&logo=veeam&logoColor=white)
-![WSUS](https://img.shields.io/badge/WSUS-Windows%20Update%20Services-0078D6?style=for-the-badge&logo=microsoft&logoColor=white)
-
----
-
-## 📚 Certifications & Training
-
-- Cisco CCNAv7: Enterprise Networking, Security and Automation
-- Cisco CCNAv7: Switching, Routing and Wireless Essentials
-- Cisco CCNAv7: Introduction to Networks
-- Fortinet FCF: Introduction to the Threat Landscape
-- Fortinet FCF: Getting Started in Cybersecurity
-- Cisco: IT Customer Support Basics
-- Cisco: Introduction to Modern AI
-- TalentCoders: Applied AI Training
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Anıl's GitHub Stats](https://github-readme-stats.vercel.app/api?username=anilkilictr&show_icons=true&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=anilkilictr&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=anilkilictr&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-## ✍️ Technical Writing
-
-I also write about networking, infrastructure, automation and AI-assisted IT workflows.
-
-- Website: [anilkilictr.com](https://www.anilkilictr.com/)
-- Medium: [medium.com/@anilkilictr](https://medium.com/@anilkilictr)
-
----
-
-## 📫 Contact
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cilik.lina@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/anilkilictr)
-[![Website](https://img.shields.io/badge/Website-Visit-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.anilkilictr.com/)
-
-</div>
-
----
-
-<div align="center">
-
-### Building practical infrastructure labs, documenting real-world troubleshooting and automating IT operations.
-
-</div>
+- [GitHub](https://github.com/anilkilictr)
+- [Website](https://www.anilkilictr.com/)
+- [LinkedIn](https://www.linkedin.com/in/anilkilictr/)
